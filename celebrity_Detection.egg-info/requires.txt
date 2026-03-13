@@ -1,0 +1,9 @@
+opencv-python
+numpy
+python-dotenv
+requests
+fastapi
+uvicorn
+langchain
+langchain-groq
+python-multipart
